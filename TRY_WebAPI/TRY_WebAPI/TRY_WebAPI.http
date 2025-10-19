@@ -1,0 +1,6 @@
+@TRY_WebAPI_HostAddress = http://localhost:5129
+
+GET {{TRY_WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
